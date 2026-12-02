@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ASEStarChart2026/ASEStarChart2026.csproj" />
+  <Project Path="ASEStarChart2026.Tests/ASEStarChart2026.Tests.csproj" />
+</Solution>
