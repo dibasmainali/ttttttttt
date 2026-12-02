@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MSTest" Version="4.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ASEStarChart2026\ASEStarChart2026.csproj" />
+  </ItemGroup>
+
+  <!-- The tests load the same tutor-supplied file that the console app uses. -->
+  <ItemGroup>
+    <None Include="..\ASEStarChart2026\Data\bigstarchart.csv"
+          Link="Data\bigstarchart.csv"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
