@@ -299,8 +299,9 @@ Feature 1 is implemented in `01Assignment1_AIprogramming_3DstarChart`. Added the
 - `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026.Tests/StarCollectionTests.cs`
 - `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026.Tests/StarNameBuilderTests.cs`
 
-**Commit:** `6311424` (implementation) and `f360cb8` (tests). No push was
-performed. The Lead AI created the local commits after the review above.
+**Commit:** `6311424` (implementation) and `f360cb8` (tests). The branch was
+pushed to `origin/feature1-create-star-chart`; PR #1 was merged into `main` as
+`5633989` on 2026-12-02.
 
 ---
 
@@ -468,5 +469,17 @@ The review found a real gap: the runtime loader accepted catalogues with fewer t
   test fixtures.
 
 **Commit:** `6311424` (implementation and runtime-minimum correction) and
-`f360cb8` (tests). No push was performed. The Lead AI created the local commits
-after the review above.
+`f360cb8` (tests). The runtime-minimum correction was included in the pushed
+Feature 1 branch; PR #1 was merged into `main` as `5633989` on 2026-12-02.
+
+---
+
+## Repository status after the Feature 1 merge
+
+- Feature 1 branch: `feature1-create-star-chart`
+- Pull request: **#1 — Feature 1 Star Chart**
+- Merge commit on `main`: `5633989`
+- Required AI evidence files: `AI_programming_log.md` and
+  `AI_domainExpert_log.md`
+- `AI_LOG.md` is not part of the submitted evidence and has been removed. The
+  assessment brief asks for the two specifically named logs above.
