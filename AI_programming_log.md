@@ -425,7 +425,36 @@ Build succeeded.
 Passed! - Failed: 0, Passed: 46, Skipped: 0, Total: 46
 ```
 
-### 3.3 My Review and Verification
+### Lead AI review
+
+- **Files inspected:** every generated source, test, project, and README file.
+- **Independent build:** `dotnet build ... --configuration Release` → **0 warnings, 0 errors**.
+- **Independent tests:** `dotnet test ... --configuration Release` → **26 passed, 0 failed, 0 skipped**.
+- **Console verification:** 2,000 loaded, 0 skipped, 88 named; Sol, Proxima Centauri, and 61 Cygni correct.
+- **Data verification:** SHA-256 of the copied CSV matches the tutor file
+  `3CD17F94FBFED5BF0E7D48A92EBB2DD1DC41D1CEC7116518C27EBF1BDE5332F2`.
+- **Structure review:** the parser (`StarCollection`), naming rules
+  (`StarNameBuilder`), model (`Star`), loader (`StarLoader`), and console entry
+  point are separated. The code is testable and documented.
+- **Issue found:** the loader did not enforce the assignment's minimum of 2,000
+  stars at runtime; only the test asserted the count. This was sent back for
+  correction (see Entry 2026-12-02-02).
+- **Limitations accepted:** no embedded line breaks in CSV fields; only the
+  Feature 1 fields are modelled; the supplied file is processed line by line.
+
+### Code evidence
+
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026/Models/Star.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026/Models/StarCollection.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026/Services/StarNameBuilder.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026/Services/StarLoader.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026/Program.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026.Tests/StarCollectionTests.cs`
+- `01Assignment1_AIprogramming_3DstarChart/ASEStarChart2026.Tests/StarNameBuilderTests.cs`
+
+**Commit:** `6311424` (implementation) and `f360cb8` (tests). The branch was
+pushed to `origin/feature1-create-star-chart`; PR #1 was merged into `main` as
+`5633989` on 2026-12-02.
 
 I reviewed every new C# file, XAML file, project file, test file, and the README
 section. I also ran the Release build and tests myself.
